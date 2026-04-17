@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(jar tf *)",
+      "Bash(xargs -I{} jar tf {})",
+      "Bash(xargs -I{} sh -c 'jar tf \"$1\" 2>/dev/null | grep \"MockitoBean\" | sed \"s|^|$1: |\"' -- {})",
+      "Bash(./gradlew compileTestJava)",
+      "Bash(./gradlew test *)",
+      "Bash(cd /tmp)",
+      "Bash(jar xf *)",
+      "Bash(javap -p org/springframework/boot/webmvc/test/autoconfigure/WebMvcTest.class)",
+      "Bash(./gradlew build *)"
+    ]
+  }
+}
